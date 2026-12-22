@@ -36,8 +36,10 @@
 
 | 冊 | タイトル | 問題数 | 案内ページ |
 |:--|:--|:--|:--|
-| 基礎問題集 1 | 変数・型・計算・出力 | 24 問 | [001/](https://esfine.github.io/python-workbook/001/) |
-| 基礎問題集 2 | 条件分岐 | 28 問 | [002/](https://esfine.github.io/python-workbook/002/) |
+| 基礎問題集 1 | Python 変数・型・計算・出力 問題集 | 24 問 | [001/](https://esfine.github.io/python-workbook/001/) |
+| 基礎問題集 2 | Python 条件分岐 問題集 | 28 問 | [002/](https://esfine.github.io/python-workbook/002/) |
+| 基礎問題集 3 | Python 繰り返し 問題集 | 28 問 | [003/](https://esfine.github.io/python-workbook/003/) |
+| 基礎問題集 4 | Python 関数・リスト・辞書 問題集 | 28 問 | [004/](https://esfine.github.io/python-workbook/004/) |
 
 ## 必要なもの
 
